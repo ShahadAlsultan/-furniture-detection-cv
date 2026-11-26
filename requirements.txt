@@ -1,0 +1,9 @@
+pillow
+opencv-python
+numpy
+matplotlib
+torch
+rfdetr
+supervision
+transformers
+accelerate
